@@ -1,0 +1,2 @@
+# About
+skillsaudit is an activity module for Moodle which allows teachers to define a list of skills that their students need to complete. Students can then rate their confidence in each skill over a period of time in a way that allows both them and their teacher to track their progress and inform their next steps.
