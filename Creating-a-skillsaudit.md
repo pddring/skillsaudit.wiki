@@ -8,4 +8,6 @@ Each skill should have an ID number (e.g. 1.1) and a name (e.g. Debug a program 
 
 ![Adding skills](https://user-images.githubusercontent.com/760604/33797999-1d497e50-dd09-11e7-9904-c19eb1769201.png)
 
-Once skills have been added, you can select which skills are relevant to this particular topic. 
+Once skills have been added, you can select which skills are relevant to this particular topic by clicking on the tick / cross to the right of each skill.
+
+You can also double click on any skill to edit it or add a help link for that skill.
