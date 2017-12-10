@@ -4,9 +4,9 @@ skillsaudit is an activity module for Moodle which allows teachers to define a l
 # Teacher actions:
 [[Creating a skillsaudit|Teacher: Creating a skillsaudit]]: Teachers can add skillsaudit activity module in order to assess the confidence and progress in any topic.
 
-[[Viewing students' progress]]: Teachers can see how confident all students are (individuals and groups) at any skill in any topic. They can also see the progress students have made over time.
+[[Viewing students' progress|Teacher: Viewing students' progress]]: Teachers can see how confident all students are (individuals and groups) at any skill in any topic. They can also see the progress students have made over time.
 
 # Student actions:
-[[Seeing all skills]]: Students can see all the skills that are involved in any topic. They're given a personal target which tells them what they're currently least confident at.
+[[Seeing all skills|Student: Seeing all skills]]: Students can see all the skills that are involved in any topic. They're given a personal target which tells them what they're currently least confident at.
 
-[[Rating a skill]]: Students can rate their confidence at any skill in a topic. They can record notes to explain what they've learnt, what they've found difficult or what they still need to learn.
+[[Rating a skill|Student:Rating a skill]]: Students can rate their confidence at any skill in a topic. They can record notes to explain what they've learnt, what they've found difficult or what they still need to learn.
