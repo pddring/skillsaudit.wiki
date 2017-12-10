@@ -1,15 +1,16 @@
 # Screenshot
 ![Skillsaudit](https://user-images.githubusercontent.com/760604/33797977-d3c42b7c-dd08-11e7-93c4-2599e27ec726.png)
 
-# About
+# Summary
 A skillsaudit is an activity module for Moodle which allows teachers to define a list of skills that their students need to complete. Students can then rate their confidence in each skill over a period of time in a way that allows both them and their teacher to track their progress and inform their next steps.
 
-# Teacher actions:
+# Instructions:
+## Teacher actions:
 [[Creating a skillsaudit|Teacher: Creating a skillsaudit]]: Teachers can add skillsaudit activity module in order to assess the confidence and progress in any topic.
 
 [[Viewing students' progress|Teacher: Viewing students' progress]]: Teachers can see how confident all students are (individuals and groups) at any skill in any topic. They can also see the progress students have made over time.
 
-# Student actions:
+## Student actions:
 [[Seeing all skills|Student: Seeing all skills]]: Students can see all the skills that are involved in any topic. They're given a personal target which tells them what they're currently least confident at.
 
 [[Rating a skill|Student:Rating a skill]]: Students can rate their confidence at any skill in a topic. They can record notes to explain what they've learnt, what they've found difficult or what they still need to learn.
@@ -31,7 +32,7 @@ After a lot of thinking, I decided that there are three meaningful measures of a
 
 # Expected use
 
-- This documentation often uses the words skillsaudit and topic interchangeably: it's assumed that a new skillsaudit module is used for each teaching topic of any course.
+- This documentation often uses the words skillsaudit and topic interchangeably: it's assumed that a new skillsaudit module is used for each teaching topic of any course. 
 - In order to demonstrate progress over time, it's encouraged that students should rate their confidence in each skill at the start of any topic and again at the end. 
 - The first rating (before the teacher teaches the topic) should be introduced as an opportunity for students to see what is coming up in a new topic and as a chance for a teacher to pitch the delivery right: if students are already confident in one particular skill it means that they can spend more time stretching / supporting other areas of the curriculum.
 - The second rating (after the teacher has taught the topic) should be introduced as an opportunity for students to reflect on how much they've understood and what they need to go back and improve. 
