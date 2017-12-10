@@ -47,3 +47,10 @@ Changing this drop down box will give a quick tick or cross next to each individ
 Changing this option will allow you to see a summary of any group if the course is set up to have groups of students.
 If the course doesn't have any groups, this will just show All Students.
 
+# Tips:
+
+- If you hover your mouse over any skill ID number you should see the description of that skill
+- If you click on any individual skill for any student you can see the ratings and comments that student has saved for that skill:
+![Seeing an individual skill summary](https://user-images.githubusercontent.com/760604/33797986-fd423c00-dd08-11e7-9888-a73f8adf52c7.png)
+- If you click on any student's name you'll see all of the comments they've saved and an overview of how their confidence and coverage has changed over time (for the current skillsaudit / topic as well as the whole course):
+![Viewing a user's summary](https://user-images.githubusercontent.com/760604/33809233-8e0efac4-ddeb-11e7-9e50-5ad6df71b9fd.png)
