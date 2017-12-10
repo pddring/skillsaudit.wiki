@@ -38,3 +38,7 @@ After a lot of thinking, I decided that there are three meaningful measures of a
 - The second rating (after the teacher has taught the topic) should be introduced as an opportunity for students to reflect on how much they've understood and what they need to go back and improve. 
 - DIRT (Dedicated Improvement and Reflection Time) seems to be all the rage at the moment so the second opportunity to rate confidence in a topic should hopefully boost students' confidence as they see their stats rising but also give them an individualised target to work on. In an ideal world, they'll then get time (in lessons or at home) to act on that target.
 - Subsequent ratings allow students to revisit skills that have been identified as a target for them to work on. At this point, they should be writing comments with evidence of what they've done to address their target or a summary of the notes they've researched that's relevant to their target rather than just saving a confidence rating.
+
+
+# Feedback / suggestions / contact
+This module is still in the development stages and I can't promise any level of support if you encounter issues whilst using it. But if you have any questions or suggestions I'd love to hear from you. Use [this contact form](https://blog.withcode.uk/about/contact/) to get in touch.
