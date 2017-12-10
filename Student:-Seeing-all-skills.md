@@ -34,7 +34,7 @@ or, if all skills in this topic have already been rated:
 Targets are updated as soon as a student saves a confidence rating.
 
 7. Help link
-This help icon only appears next to the target if the target skill has been edited to include a link to a resource / web page that is relevant to that particular skill. This can be done by the teacher double clicking on the skill when editing the skillsaudit settings. For example, if a revision guide is available for the current course at http://www.example.com/revision_guide.pdf and page 37 is relevant to skill 2.1, it'd be useful to add the following link to that skill: http://www.example.com/revision_guide.pdf#page=37 so that students can quickly get help on that skill when it's been identified as their target to work on.
+This help icon only appears next to the target if the target skill has been edited to include a link to a resource / web page that is relevant to that particular skill. This can be done by the teacher double clicking on the skill when editing the skillsaudit settings. For example, if a revision guide is available for the current course at http://www.example.com/revision_guide.pdf and page 37 is relevant to skill 1.1.2, it'd be useful to add the following link to that skill: http://www.example.com/revision_guide.pdf#page=37 so that students can quickly get help on that skill when it's been identified as their target to work on.
 
 
 
