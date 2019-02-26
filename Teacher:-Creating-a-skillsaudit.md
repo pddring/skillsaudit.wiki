@@ -19,12 +19,16 @@ The first time you create a skillsaudit for any course, the list of skills will 
 
 ### Adding new skills
 
-Each skill should have an ID number (e.g. 1.1) and a name (e.g. Debug a program in python)
+Each skill should have an ID number (e.g. 1.1) and a name (e.g. Debug a program in python). You can also add a link for each skill which should help students improve if they need help on that learning objective / skill.
 
 The ID number should be something that is useful for students and / or teachers (e.g. taken from the exam specification document or topic number from a revision guide). Failing that, just use consecutive numbers. Skills will be displayed in order of this ID number so it might be worth making sure that they go something like 1.01, 1.02, 1.03 etc... rather than 1.1, 1.2... 1.10, 1.11.
 
 Type (or copy and paste) ID numbers and skill descriptions into the 'Add new skills' box. There should be a space between the ID number and the description (make sure there's no spaces in the ID number):
 ![image](https://user-images.githubusercontent.com/760604/33808809-4f7f5b8e-dde4-11e7-976c-e401146f7042.png)
+
+You can also add a link for each skill after the description (it must start with http:// or https://).
+I'd recommend putting all the skills into a spreadsheet then copying and pasting them into this box. Use three columns:
+SkillID | Description | Link URL
 
 You'll get a preview of the skills when you click 'Add new skills' before they actually get added so you'll be able to check if they've been detected properly from what you've written / pasted in.
 
