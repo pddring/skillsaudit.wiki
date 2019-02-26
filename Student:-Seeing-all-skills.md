@@ -1,6 +1,6 @@
 When a student clicks on a skillsaudit they see a box that suggests what their current target should be based on their current progress, confidence and coverage. They then see all of the skills relevant to this skillsaudit alongside their most recent confidence rating:
 
-![Summary](https://user-images.githubusercontent.com/760604/33797963-b6b05056-dd08-11e7-91db-6384a95ced97.png)
+![image](https://user-images.githubusercontent.com/760604/53436361-f6620a80-39f2-11e9-85d1-5f79bbb0ebb2.png)
 
 The summary stats have changed a lot thanks to some really helpful feedback from students. Here's what all the different parts mean:
 ![image](https://user-images.githubusercontent.com/760604/53430121-d4ae5680-39e5-11e9-89b3-a8dc2f09b983.png)
