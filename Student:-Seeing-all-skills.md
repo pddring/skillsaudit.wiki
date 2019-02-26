@@ -2,8 +2,8 @@ When a student clicks on a skillsaudit they see a box that suggests what their c
 
 ![Summary](https://user-images.githubusercontent.com/760604/33797963-b6b05056-dd08-11e7-91db-6384a95ced97.png)
 
-The summary box is admittedly pretty confusing (sorry). Here's what all the stats mean:
-![image](https://user-images.githubusercontent.com/760604/33809442-df37cd92-ddee-11e7-8205-d6e591af8a3c.png)
+The summary stats have changed a lot thanks to some really helpful feedback from students. Here's what all the different parts mean:
+![image](https://user-images.githubusercontent.com/760604/53430121-d4ae5680-39e5-11e9-89b3-a8dc2f09b983.png)
 
 1. Coverage for this topic.
 In this example, there are two skills for this skillsaudit. Both have been rated by this student. A higher number is better here as it indicates that the student has covered more of the skills relevant to this topic.
